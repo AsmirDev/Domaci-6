@@ -1,0 +1,58 @@
+.porscheOld img {
+    width: 300px;
+    
+}
+
+.porscheOld {
+    margin: 10px;
+    width: 300px;
+    border: groove;
+    padding-bottom: 10px;
+    text-align: center;
+    background-color: rgb(223, 228, 231);
+
+}
+
+.porscheOld button {
+    color: white;
+    background-color: black;
+    width: 90px;
+}
+
+.fordOld img {
+    width: 300px;
+}
+
+.fordOld {
+    margin: 10px;
+    width: 300px;
+    border: groove;
+    padding-bottom: 10px;
+    text-align: center;
+    background-color: rgb(223, 228, 231);   
+}
+
+.fordOld button {
+    color: white;
+    background-color: black;
+    width: 90px;
+}
+
+.mercedesOld img {
+    width: 300px;
+}
+
+.mercedesOld {
+    margin: 10px;
+    width: 300px;
+    border: groove;
+    padding-bottom: 10px;
+    text-align: center;
+    background-color: rgb(223, 228, 231);   
+}
+
+.mercedesOld button {
+    color: white;
+    background-color: black;
+    width: 90px;
+}
